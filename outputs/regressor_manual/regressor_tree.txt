@@ -1,0 +1,10 @@
+prev_sp500_return_pct <= -2.55 (samples=470, mean=-0.06%)
+    revenue_growth_pct <= 3.02 (samples=50, mean=2.84%)
+        Leaf: predict 0.29% (samples=22, std=5.79)
+    revenue_growth_pct > 3.02
+        Leaf: predict 4.84% (samples=28, std=5.97)
+prev_sp500_return_pct > -2.55
+    pce_mom_growth_pct <= 0.579 (samples=420, mean=-0.41%)
+        Leaf: predict -0.82% (samples=340, std=5.28)
+    pce_mom_growth_pct > 0.579
+        Leaf: predict 1.38% (samples=80, std=6.54)

@@ -1,0 +1,11 @@
+Manual variance-based Decision Tree Regressor
+Best split: maximum weighted variance reduction
+Jan-Nov training rows: 470
+December held-out rows: 40
+Best params: {'max_depth': 2, 'min_samples_leaf': 20, 'min_samples_split': 10}
+Mean CV MAE: 3.7943
+Pooled OOF MAE: 3.7943 (baseline always 0%: 3.6767)
+December MAE: 2.5643
+December baseline MAE (always 0%): 2.5086
+December direction accuracy: 0.5250
+December targets were not used in fitting or tuning.
