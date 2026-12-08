@@ -73,12 +73,12 @@ Run from the project root, in this order:
 
 ## Key Results
 
-| | Validation (weeks 23-47) | December 2025 |
-|---|---|---|
-| Classifier accuracy | 0.564 (majority baseline 0.552) | see `classifier_december_predictions.csv` |
-| Regressor MAE | 3.79 (baseline 3.68) | 2.56 (baseline 2.51) |
-| Combined strategy | $930.57 | $1,003.38 |
-| Buy and hold | $930.57 | $1,003.38 |
+Validation (weeks 23-47) | December 2025 
+
+Classifier accuracy: 0.564 (majority baseline 0.552)  see `classifier_december_predictions.csv` 
+Regressor MAE: 3.79 (baseline 3.68) | 2.56 (baseline 2.51) 
+Combined strategy: $930.57 | $1,003.38 
+Buy and hold: $930.57 | $1,003.38 
 
 Neither model clearly outperformed its baseline, and threshold tuning chose
 not to trade, so the combined strategy matched buy-and-hold.
