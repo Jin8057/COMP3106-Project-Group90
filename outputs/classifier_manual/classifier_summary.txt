@@ -1,7 +1,7 @@
 Manual entropy-based Decision Tree Classifier
 Best split: maximum weighted information gain
 Jan-Nov training rows: 470
-December held-out rows: 0
+December held-out rows: 40
 Best params: {'max_depth': 3, 'min_samples_leaf': 20, 'min_samples_split': 10}
 Mean CV accuracy: 0.5640
 Mean CV precision: 0.4254
