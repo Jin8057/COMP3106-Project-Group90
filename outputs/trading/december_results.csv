@@ -1,0 +1,6 @@
+strategy,setting,final_value,total_return_pct,largest_weekly_loss,buys,sells,holds
+Combined (AI),threshold=1.0%,1003.38,0.34,-6.06,0,0,40
+Classifier only,,1003.47,0.35,-7.02,12,7,21
+Regressor only,threshold=1.0%,1003.38,0.34,-6.06,0,0,40
+Buy and hold,,1003.38,0.34,-6.06,0,0,40
+Probability (extra),"P(up)>=0.55, threshold=1.0%",1003.38,0.34,-6.06,0,0,40

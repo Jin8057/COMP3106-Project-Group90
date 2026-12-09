@@ -86,11 +86,17 @@ def draw_tree(tree, filename, max_draw_depth=4):
 def main():
     parser = argparse.ArgumentParser(description="Train a manually implemented decision tree classifier")
     parser.add_argument("--input", default="data/processed/merged_dataset.csv")
+    parser.add_argument("--test-input", default="data/processed/december_test_data.csv")
     parser.add_argument("--output-dir", default="outputs/classifier_manual")
     args = parser.parse_args()
     out = Path(args.output_dir)
     out.mkdir(parents=True, exist_ok=True)
     df = pd.read_csv(args.input, parse_dates=["week_date"])
+    # December rows live in a separate file that mixes date formats
+    test_df = pd.read_csv(args.test_input)
+    test_df["week_date"] = test_df["week_date"].map(pd.Timestamp)
+    test_df = test_df[(test_df["week_date"] >= "2025-12-01") & (test_df["week_date"] < "2026-01-01")]
+    df = pd.concat([df[df["week_date"] < "2025-12-01"], test_df], ignore_index=True)
     required = ["ticker", "week_date", TARGET] + FEATURES
     missing = sorted(set(required) - set(df.columns))
     if missing:
