@@ -71,14 +71,20 @@ Run from the project root, in this order:
   - `simulate_trading.py`: Buy/Sell/Hold simulation
 - `outputs/`: cross-validation tables, predictions, trees, and results
 
+
 ## Key Results
 
-Validation (weeks 23-47) | December 2025 
+| Metric | Validation (weeks 23–47) | December 2025 |
+|---|---:|---:|
+| Classifier Accuracy | 0.564 | 0.475 |
+| Majority-Class Baseline Accuracy | 0.552 | 0.525 |
+| Regressor MAE | 3.794 | 2.564 |
+| Zero-Return Baseline MAE | 3.677 | 2.509 |
+| Combined Strategy Final Value | $930.57 | $1,003.38 |
+| Buy-and-Hold Final Value | $930.57 | $1,003.38 |
 
-Classifier accuracy: 0.564 (majority baseline 0.552)  see `classifier_december_predictions.csv` 
-Regressor MAE: 3.79 (baseline 3.68) | 2.56 (baseline 2.51) 
-Combined strategy: $930.57 | $1,003.38 
-Buy and hold: $930.57 | $1,003.38 
+*MAE is measured in percentage points. Both portfolio simulations start with $1,000.*
 
-Neither model clearly outperformed its baseline, and threshold tuning chose
-not to trade, so the combined strategy matched buy-and-hold.
+Neither model consistently outperformed its prediction baseline. The selected combined trading strategy made no trades and therefore achieved the same portfolio return as buy-and-hold.
+
+For detailed methodology, additional trading strategy comparisons, and discussion of limitations, see the final project report.
